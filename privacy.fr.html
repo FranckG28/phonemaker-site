@@ -17,10 +17,10 @@
 </header>
 <main>
   <h1>Politique de confidentialité</h1>
-  <p class="muted">PhoneMaker, par Franck G. S’applique à la version 1.0.0. Mise à jour le 6 décembre 2026.</p>
+  <p class="muted">PhoneMaker, par Franck G. S’applique à la version 1.0.0. Mise à jour le 19 décembre 2026.</p>
 
   <h2>En bref</h2>
-  <p>Le jeu n’a ni compte, ni publicité, ni mesure d’audience, ni pistage. Ton entreprise est sauvegardée sur ton téléphone. Le jeu n’envoie quelque chose que dans deux cas : quand il vérifie si son contenu a une mise à jour, et quand tu m’envoies un retour.</p>
+  <p>Le jeu n’a ni compte, ni publicité, ni mesure d’audience, ni pistage. Ton entreprise est sauvegardée sur ton téléphone. Le jeu n’envoie quelque chose que dans trois cas : quand il vérifie si son contenu a une mise à jour, quand il rencontre une erreur, et quand tu m’envoies un retour.</p>
 
   <h2>Ce qui reste sur ton téléphone</h2>
   <ul>
@@ -41,6 +41,19 @@
     <li>l’adresse IP du téléphone, comme pour toute requête sur internet.</li>
   </ul>
   <p>Elle ne contient rien sur ton entreprise et aucun identifiant publicitaire. Expo reçoit cette requête ; voir <a href="https://expo.dev/privacy">expo.dev/privacy</a>.</p>
+
+  <h2>Les rapports d’erreur</h2>
+  <p>Quand le jeu plante ou tombe sur une erreur imprévue, il envoie un rapport de lui-même, pour que je puisse corriger sans que tu aies à m’écrire. Le rapport reste sur ton téléphone jusqu’à ce que tu quittes le jeu. Après un plantage, il part la prochaine fois que tu ouvres puis quittes le jeu.</p>
+  <p>Il contient :</p>
+  <ul>
+    <li>l’erreur : son type, son message, l’heure à laquelle elle s’est produite et sa trace, c’est-à-dire la suite d’étapes du code du jeu qui y a mené. Si c’est l’application elle-même qui plante, la cause technique donnée par le système s’y ajoute ;</li>
+    <li>la version du jeu, son numéro de build et sa mise à jour, le canal de diffusion qu’il suit et les versions des outils Expo avec lesquels il est fait ;</li>
+    <li>le modèle du téléphone, la version du système et la langue du téléphone ;</li>
+    <li>l’identifiant aléatoire décrit dans la recherche de mises à jour, et un autre qui change à chaque lancement du jeu ;</li>
+    <li>l’adresse IP du téléphone, comme pour toute requête sur internet. Expo en déduit le pays.</li>
+  </ul>
+  <p>Il ne contient rien sur ton entreprise, rien de ce que tu as écrit et aucun identifiant publicitaire. Tant que le jeu tourne normalement, rien ne part : ni ta façon de jouer, ni les performances du jeu.</p>
+  <p>Les rapports arrivent au service d’erreurs d’Expo (Expo Observe, à l’adresse <code>o.expo.dev</code>) ; voir <a href="https://expo.dev/privacy">expo.dev/privacy</a>. Pour chaque nouvelle erreur, son type, son message, son heure et la plateforme sont aussi rangés comme ticket dans le dépôt GitHub privé décrit à la section « Les retours ».</p>
 
   <h2>Les retours</h2>
   <p>« Envoyer un retour », dans Réglages ou en secouant ton téléphone, ne m’envoie un mot que lorsque tu touches Envoyer. Ce mot contient :</p>

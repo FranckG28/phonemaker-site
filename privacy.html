@@ -17,10 +17,10 @@
 </header>
 <main>
   <h1>Privacy policy</h1>
-  <p class="muted">PhoneMaker, by Franck G. Applies to version 1.0.0. Last updated 6 December 2026.</p>
+  <p class="muted">PhoneMaker, by Franck G. Applies to version 1.0.0. Last updated 19 December 2026.</p>
 
   <h2>In short</h2>
-  <p>The game has no account, no ads, no analytics and no tracking. Your company is saved on your phone. The game sends something in two cases only: when it checks for an update to its content, and when you send me feedback.</p>
+  <p>The game has no account, no ads, no analytics and no tracking. Your company is saved on your phone. The game sends something in three cases only: when it checks for an update to its content, when it meets an error, and when you send me feedback.</p>
 
   <h2>What stays on your phone</h2>
   <ul>
@@ -41,6 +41,19 @@
     <li>the phone’s IP address, as with any request on the internet.</li>
   </ul>
   <p>It carries nothing about your company and no advertising identifier. Expo receives this request; see <a href="https://expo.dev/privacy">expo.dev/privacy</a>.</p>
+
+  <h2>Error reports</h2>
+  <p>When the game crashes or meets an error it did not expect, it sends a report on its own, so that I can fix it without you having to write to me. The report waits on your phone until you leave the game. After a crash, it goes the next time you open the game and leave it.</p>
+  <p>It carries:</p>
+  <ul>
+    <li>the error: its type, its message, when it happened and its trace, the list of the steps in the game’s code that led to it. For a crash of the app itself, also the technical cause the system gives;</li>
+    <li>the game’s version, build and update, the release channel it follows, and the versions of the Expo tools it is made with;</li>
+    <li>the phone model, the system version and the phone’s language;</li>
+    <li>the random identifier described under the update check, and another that changes each time the game starts;</li>
+    <li>the phone’s IP address, as with any request on the internet. Expo works out the country from it.</li>
+  </ul>
+  <p>It carries nothing about your company, nothing you wrote and no advertising identifier. Nothing is sent while the game works as it should: not how you play, nor how fast the game runs.</p>
+  <p>Reports go to Expo’s error service (Expo Observe, at <code>o.expo.dev</code>); see <a href="https://expo.dev/privacy">expo.dev/privacy</a>. For each new error, its type, message and time and the platform are also filed as an issue in the private GitHub repository described under Feedback.</p>
 
   <h2>Feedback</h2>
   <p>Send feedback, in Settings or by shaking your phone, sends me a note only when you tap Send. It carries:</p>
